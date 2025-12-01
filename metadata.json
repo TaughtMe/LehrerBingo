@@ -1,0 +1,5 @@
+{
+  "name": "LehrerBingo",
+  "description": "Ein interaktives Bingo-Spiel für Lehrerkonferenzen mit Multiplayer-Simulation und KI-generierten Inhalten.",
+  "requestFramePermissions": []
+}
